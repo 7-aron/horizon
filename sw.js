@@ -23,6 +23,11 @@ const FILES = {
  "assets/course/wander.jpg": "c81b67dc29c86c66",
  "assets/course/wander.mp3": "63db5faf0cf6153a",
  "assets/mark.png": "7e99aacb909df5e4",
+ "assets/mood/clear.jpg": "febdb35b056c44af",
+ "assets/mood/fair.jpg": "2ff97af7aeca0e07",
+ "assets/mood/grey.jpg": "adf5c1dd58a641af",
+ "assets/mood/rain.jpg": "1291db1e6a89da99",
+ "assets/mood/storm.jpg": "bbec7e1cdf6a191f",
  "assets/scenes/cloud.jpg": "a9e97ab8ff3f0524",
  "assets/scenes/dawn.jpg": "e379abc5fa6ebf7d",
  "assets/scenes/moon.jpg": "546cab2b068f9f5e",
@@ -51,7 +56,7 @@ const FILES = {
  "assets/stories/river.mp3": "32c61ec780b3b51d",
  "canvaskit.wasm": "eb68c7a7f602d8cb",
  "index.html": "6d004239b55cda56",
- "js/app.js": "747cbb9cf0df6bee"
+ "js/app.js": "0de14dc256e96af4"
 };
 const HOME = self.registration.scope;
 /** The voices: long, and not needed to open. Fetched once everything else is in. */
