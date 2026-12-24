@@ -8,6 +8,20 @@ const FILES = {
  "assets/back-icon.png": "84cf5eb3b20250f6",
  "assets/clear-icon.png": "d03a5cd7a66ef10c",
  "assets/close-icon.png": "b1bc1810ca23e2c3",
+ "assets/course/alone.jpg": "f8dc2d9a5e9072fd",
+ "assets/course/alone.mp3": "b85af148f93733cd",
+ "assets/course/arrive.jpg": "14b033e41079437a",
+ "assets/course/arrive.mp3": "dede714f863f9b7e",
+ "assets/course/body.jpg": "42702d5655df0f26",
+ "assets/course/body.mp3": "f940940b5b304e36",
+ "assets/course/breath.jpg": "6e4a8ea8955036d9",
+ "assets/course/breath.mp3": "11b419ac4be90c22",
+ "assets/course/listen.jpg": "4fb8826537d73de8",
+ "assets/course/listen.mp3": "7126745f556948f3",
+ "assets/course/room.jpg": "fa0f407b2e9155b7",
+ "assets/course/room.mp3": "5fc03f7c3b9b0fb3",
+ "assets/course/wander.jpg": "c81b67dc29c86c66",
+ "assets/course/wander.mp3": "63db5faf0cf6153a",
  "assets/mark.png": "7e99aacb909df5e4",
  "assets/scenes/cloud.jpg": "a9e97ab8ff3f0524",
  "assets/scenes/dawn.jpg": "e379abc5fa6ebf7d",
@@ -37,11 +51,11 @@ const FILES = {
  "assets/stories/river.mp3": "32c61ec780b3b51d",
  "canvaskit.wasm": "eb68c7a7f602d8cb",
  "index.html": "6d004239b55cda56",
- "js/app.js": "b28756d1b5f70c19"
+ "js/app.js": "747cbb9cf0df6bee"
 };
 const HOME = self.registration.scope;
-/** Long, and no use until bedtime. Fetched once everything else is in. */
-const LATER = /^assets\/stories\//;
+/** The voices: long, and not needed to open. Fetched once everything else is in. */
+const LATER = /^assets\/(stories|course)\/.*\.mp3$/;
 const store = caches.open('horizon');
 // Kept under its fingerprint: two versions can sit side by side, and what has not changed is never fetched twice.
 const keyOf = (path) => `${HOME}${path}?v=${FILES[path]}`;
