@@ -13,6 +13,7 @@ const FILES = {
  "assets/scenes/dawn.jpg": "e379abc5fa6ebf7d",
  "assets/scenes/moon.jpg": "546cab2b068f9f5e",
  "assets/scenes/noon.jpg": "45ccab25f504416a",
+ "assets/scenes/still.jpg": "01cc4701c4edf58d",
  "assets/scenes/tide.jpg": "875fc4f46ce86ad0",
  "assets/search-icon.png": "5d075e0c287c4f44",
  "assets/sleep/brook.jpg": "d07b4758f7c13bf5",
@@ -36,7 +37,7 @@ const FILES = {
  "assets/stories/river.mp3": "32c61ec780b3b51d",
  "canvaskit.wasm": "eb68c7a7f602d8cb",
  "index.html": "6d004239b55cda56",
- "js/app.js": "1892df57cc1a72a2"
+ "js/app.js": "b28756d1b5f70c19"
 };
 const HOME = self.registration.scope;
 /** Long, and no use until bedtime. Fetched once everything else is in. */
